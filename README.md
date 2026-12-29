@@ -2,7 +2,7 @@
 
 One page for all your profiles: add your links, make the page yours, and share it. In English and Arabic.
 
-**Live:** https://LIVE
+**Live:** https://devlinks-two-tau.vercel.app
 
 ## What it does
 
