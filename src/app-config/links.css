@@ -1,0 +1,175 @@
+/*
+ * The design's tokens, from the Figma file's "Colors" page, laid over the RSK kit's.
+ * #633CFF purple · #BEADFF its hover · #EFEBFF its wash · #333333 ink · #737373 grey · #D9D9D9 lines · #EEEEEE fog · #FAFAFA page · #FF3939 red
+ */
+:root,
+.light {
+  --brand: #633cff;
+  --brand-soft: #beadff;
+  --brand-wash: #efebff;
+  --fog: #eeeeee;
+
+  --canvas: #fafafa;
+  --surface: #ffffff;
+  --surface-raised: #ffffff;
+  --surface-sunken: #fafafa;
+  --overlay: rgb(0 0 0 / 0.5);
+
+  --fg: #333333;
+  --fg-muted: #737373;
+  --border: #d9d9d9;
+  --border-strong: #8c8c8c;
+  --border-subtle: #d9d9d9;
+  --hover: #efebff;
+
+  --danger: #d92020;
+  --accent: #633cff;
+  --accent-fg: #ffffff;
+  --accent-hover: #beadff;
+  --ring: #633cff;
+  --ink-thickness: 0px;
+  --shadow-glow: 0 0 2rem rgb(99 60 255 / 0.25);
+  --shadow-soft: 0 0 2rem rgb(0 0 0 / 0.1);
+}
+
+@theme inline {
+  --color-white: #ffffff;
+  --color-black: #000000;
+  --color-brand: var(--brand);
+  --color-brand-soft: var(--brand-soft);
+  --color-brand-wash: var(--brand-wash);
+  --color-fog: var(--fog);
+  --shadow-glow: var(--shadow-glow);
+  --shadow-soft: var(--shadow-soft);
+}
+
+/* Each platform's own colour. */
+@theme static {
+  --color-site-github: #1a1a1a;
+  --color-site-frontend-mentor: #ffffff;
+  --color-site-twitter: #43b7e9;
+  --color-site-linkedin: #2d68ff;
+  --color-site-youtube: #ee3939;
+  --color-site-facebook: #2442ac;
+  --color-site-twitch: #ee3fc8;
+  --color-site-devto: #333333;
+  --color-site-codewars: #8a1a50;
+  --color-site-freecodecamp: #302267;
+  --color-site-gitlab: #eb4925;
+  --color-site-hashnode: #0330d1;
+  --color-site-stack-overflow: #ec7100;
+}
+
+@theme {
+  --radius-panel: 0.75rem;
+  --radius-box: 0.5rem;
+  --radius-sheet: 1.5rem;
+  --radius-stage: 2rem;
+  --breakpoint-tablet: 48rem;
+  --breakpoint-desktop: 72rem;
+  --grid-template-columns-editor: minmax(0, 560fr) minmax(0, 808fr);
+  --ease-settle: cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+/* The design system's text styles. */
+@utility type-title {
+  font: 700 1.5rem/2.25rem var(--font-sans);
+
+  @media (width >= 48rem) {
+    font-size: 2rem;
+    line-height: 3rem;
+  }
+}
+@utility type-big {
+  font: 700 2rem/3rem var(--font-sans);
+}
+@utility type-strong {
+  font: 600 1rem/1.5rem var(--font-sans);
+}
+@utility type-bold {
+  font: 700 1rem/1.5rem var(--font-sans);
+}
+@utility type-text {
+  font: 400 1rem/1.5rem var(--font-sans);
+}
+@utility type-small {
+  font: 400 0.75rem/1.125rem var(--font-sans);
+}
+@utility type-name {
+  font: 600 1.125rem/1.6875rem var(--font-sans);
+}
+@utility type-mail {
+  font: 400 0.875rem/1.3125rem var(--font-sans);
+}
+/* The kit's sign-in pages ask for these. */
+@utility type-panel-title {
+  font: 700 1.5rem/2.25rem var(--font-sans);
+
+  @media (width >= 48rem) {
+    font-size: 2rem;
+    line-height: 3rem;
+  }
+}
+@utility type-body {
+  font: 400 1rem/1.5rem var(--font-sans);
+}
+
+/* ---- The finished page is somebody's own site, so it arrives; the editor is a tool, and only answers. ---- */
+@keyframes stage-in {
+  from {
+    transform: translateY(-100%);
+  }
+}
+@keyframes sheet-in {
+  from {
+    opacity: 0;
+    transform: translateY(2rem) scale(0.97);
+  }
+}
+@keyframes link-in {
+  from {
+    opacity: 0;
+    transform: translateY(1rem);
+  }
+}
+@utility stage-in {
+  @media (prefers-reduced-motion: no-preference) {
+    animation: stage-in 700ms var(--ease-settle);
+  }
+}
+@utility sheet-in {
+  @media (prefers-reduced-motion: no-preference) {
+    animation: sheet-in 700ms var(--ease-settle) 150ms backwards;
+  }
+}
+@utility link-in {
+  @media (prefers-reduced-motion: no-preference) {
+    animation: link-in 500ms var(--ease-settle) calc(400ms + var(--step, 0) * 70ms) backwards;
+  }
+}
+
+/* Text runs in its own direction, from the page's side of the box. */
+@utility own-direction {
+  unicode-bidi: plaintext;
+
+  [dir='rtl'] & {
+    text-align: right;
+  }
+}
+
+/* The password-reset pages' kit fields and buttons, sized and shaped like this app's. */
+@utility auth-look {
+  input:not([data-own]) {
+    font: 400 1rem/1.5rem var(--font-sans);
+  }
+  [data-slot='input'] {
+    min-height: 3.5rem;
+    border-radius: 0.5rem;
+    border-color: var(--border);
+  }
+  button[type='submit'] {
+    font: 600 1rem/1.5rem var(--font-sans);
+    height: 3.5rem;
+    border-radius: 0.5rem;
+  }
+}

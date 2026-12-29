@@ -1,0 +1,91 @@
+{
+  "title": "devlinks",
+  "skip": "Skip to content",
+  "nav": {
+    "main": "Main menu",
+    "links": "Links",
+    "details": "Profile Details",
+    "preview": "Preview"
+  },
+  "links": {
+    "title": "Customize your links",
+    "text": "Add/edit/remove links below and then share all your profiles with the world!",
+    "add": "Add new link",
+    "full": "That’s all {{count}} links a page can hold",
+    "emptyTitle": "Let’s get you started",
+    "emptyText": "Use the “Add new link” button to get started. Once you have more than one link, you can reorder and edit them. We’re here to help you share your profiles with everyone!",
+    "link": "Link #{{number}}",
+    "move": "Move link #{{number}}",
+    "remove": "Remove",
+    "removeNumber": "Remove link #{{number}}",
+    "platform": "Platform",
+    "url": "Link",
+    "hint": "e.g. {{example}}",
+    "empty": "Can’t be empty",
+    "wrong": "Please check the URL",
+    "save": "Save"
+  },
+  "drag": {
+    "help": "Press Space to pick the link up, the arrows to move it, Space again to put it down, and Escape to leave it where it was.",
+    "up": "Picked up {{name}}, number {{number}}.",
+    "over": "{{name}} is now number {{number}}.",
+    "down": "{{name}} was put down as number {{number}}.",
+    "cancel": "{{name}} went back to where it was."
+  },
+  "details": {
+    "title": "Profile Details",
+    "text": "Add your details to create a personal touch to your profile.",
+    "photo": "Profile picture",
+    "upload": "Upload Image",
+    "change": "Change Image",
+    "removePhoto": "Remove the picture",
+    "photoHint": "Image must be below 1024x1024px. Use PNG or JPG format.",
+    "photoType": "That isn’t a PNG or JPG we can read.",
+    "photoSize": "That picture is bigger than 1024x1024px.",
+    "firstName": "First name*",
+    "lastName": "Last name*",
+    "email": "Email",
+    "firstHint": "e.g. John",
+    "lastHint": "e.g. Appleseed",
+    "emailHint": "e.g. email@example.com",
+    "empty": "Can’t be empty",
+    "badEmail": "Please check the email"
+  },
+  "phone": "How your page will look",
+  "nobody": "Your name",
+  "saved": "Your changes have been successfully saved!",
+  "notSaved": "Your changes couldn’t be saved. Check your connection and try again.",
+  "preview": {
+    "back": "Back to Editor",
+    "share": "Share Link",
+    "copied": "The link has been copied to your clipboard!",
+    "copyFailed": "The link couldn’t be copied: {{link}}",
+    "saveFirst": "Save your changes first, so people see them.",
+    "needsAccount": "Create an account to get a link of your own.",
+    "visit": "{{name}}’s {{platform}} (opens in a new tab)",
+    "noLinks": "No links yet.",
+    "photoOf": "{{name}}"
+  },
+  "missing": {
+    "title": "There is no page at this link",
+    "text": "It may have been mistyped, or its owner has left.",
+    "home": "Make a page of your own"
+  },
+  "failed": {
+    "title": "We couldn’t load this page. Check your connection and try again.",
+    "retry": "Try again"
+  },
+  "account": {
+    "guest": "Account: not signed in",
+    "open": "{{name}}’s account",
+    "demo": "You’re trying the demo",
+    "demoHint": "Your changes stay in this browser.",
+    "signUp": "Create an account",
+    "signIn": "Login",
+    "signOut": "Log out",
+    "language": "العربية",
+    "reset": "Put the sample back",
+    "resetDone": "The sample is back",
+    "signedIn": "Signed in"
+  }
+}
